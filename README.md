@@ -8,4 +8,3 @@ kaydetmek amacıyla oluşturulmuştur.
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
-| 05.12.2026 | C# Diziler (Arrays) | [programlama/diziler.md](programlama/diziler.md) |
